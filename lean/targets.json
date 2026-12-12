@@ -9,5 +9,35 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-210252-2F62-VegaBlowupSlackIdentities",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "In a Vega blow-up, the sum of the six cycle-vertex slacks equals the combined size of the two center classes. A border vertex of color $c$ misses as many other-color border vertices as the size of its own border minus its slack and the two cycle-vertex slacks of color $c$.",
+          "title": "Slack identities in Vega blow-ups",
+          "value": "The two counts are reused to control available vertices and the numerical border completion criteria."
+        },
+        "zh": {
+          "statement": "在 Vega 吹胀图中，六个环顶点的度数余量之和等于两个中心类的大小之和。颜色 $c$ 的边界顶点未连接的其他颜色边界顶点数，等于本色边界的大小减去自身与本色两个环顶点的度数余量。",
+          "title": "Vega 吹胀图的度数余量恒等式",
+          "value": "使Vega 吹胀图的度数余量恒等式成为可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "César Bispo",
+          "Walner Mendonça",
+          "Guilherme Oliveira Mota"
+        ],
+        "locator": "Section 4, page 4, Fact 4.1",
+        "path": "README.md",
+        "prior_credit": "César Bispo Walner Mendonça Guilherme Oliveira Mota give the stated result or question.",
+        "revision": "09005e6f7973383352c2685cf9808e8a50df2163",
+        "sha256": "6e5257904a5871e9fad22b6d0c8b4ef8f065a6dac0288797d337b21e8619cd84"
+      },
+      "state": "preparing",
+      "target_digest": "5600dff887769991e9edf105d71f81d63e26d5fbb88517f77b5da7bfdeb8a5c7"
+    }
+  }
 }
