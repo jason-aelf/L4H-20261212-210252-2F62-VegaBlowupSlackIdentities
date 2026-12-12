@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The deleted center has zero weight. A deleted red-zero label is excluded from the second identity.",
+      "clause": "source-claim",
+      "conclusion": "The conjunction gives the total six-class slack and the number of other-color border vertices missed by each class.",
+      "definitions": "Slack is taken over the rationals as degree minus one third of the total order. Missed vertices lie outside the chosen border.",
+      "dependencies": "The two counts count noncenters twice and centers three times in the first identity, then compare the three neighborhoods in the second.",
+      "hypotheses": "The class map has nonempty retained classes and identifies adjacency exactly.",
+      "nonvacuity": "The identities apply to the unit-weight base graph and to arbitrary positive blow-up class sizes.",
+      "quantifiers": "Part one counts all six cycle classes. Part two applies to every retained border vertex and its own color.",
+      "scope_and_credit": "Part one is also attributed to the earlier Łuczak, Polcyn and Reiher argument. Both parts occur in Fact four point one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5d309acddf5c55c9ce29f23e1398475cc4d59a6bf7dadf1a0355e8a23f92dcbf",
+  "repository": "lean4human/L4H-20261212-210252-2F62-VegaBlowupSlackIdentities",
+  "reviewer_operation": "site-review-zGNRDiizlZNHM2Tm2CDsh1H1Vgr2ZzbxixeeEtDBdhE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed edition location, frozen manuscript and exact Lean target were independently compared. Both byte digests and the actual clause strings match. The conjunction gives the total six-class slack and the number of other-color border vertices missed by each class. Part one is also attributed to the earlier Łuczak, Polcyn and Reiher argument. Both parts occur in Fact four point one. The source location is Section 4, page 4, Fact 4.1. The class map has nonempty retained classes and identifies adjacency exactly.",
+  "source_digest": "6e5257904a5871e9fad22b6d0c8b4ef8f065a6dac0288797d337b21e8619cd84",
+  "target_id": "proposition"
+}
